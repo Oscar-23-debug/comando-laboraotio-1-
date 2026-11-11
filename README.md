@@ -94,6 +94,7 @@ postmap lmdb:/etc/postfix/sasl_passwd
 chown rooot::root /etc/postflix/sasl_passwd
 chmd 600 /etc/postflix/sasl_passwd
 postfix check
+
 systemctl restart postfix
 systemcl startus postfix
 printf 'Nombre:Oscar Valois\nMatricula:2025-2266 | mail -r oscarvalois23oyn@gmail.com -s 'MasbruFueALAGuerra' os3conadrian@gmail.com
